@@ -1,3 +1,5 @@
+using BankingSystemWebAPI.Middleware;
+
 var builder = WebApplication.CreateBuilder(args);
 
 
@@ -15,5 +17,6 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUI();
 }
 
+app.UseMiddleware<LoggingMiddleware>();
 app.MapControllers();
 app.Run();
