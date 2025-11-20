@@ -13,7 +13,7 @@ public class LoggingMiddleware
     {
         Console.WriteLine("---------------------------------------------------------------");
         Console.WriteLine($"Request: {context.Request.Method} {context.Request.Path}");
-        Console.WriteLine("---------------------------------------------------------------");
+        Console.WriteLine("-----------------------------------------------------------djs----");
         await _next(context);
     }
 }
